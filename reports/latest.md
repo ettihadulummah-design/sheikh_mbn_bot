@@ -1,17 +1,17 @@
 # Binance Conservative Spot Scanner
-- Scan time (UTC): 2026-12-15T10:50:37+00:00
+- Scan time (UTC): 2026-12-16T04:57:59+00:00
 - Capital: $300.00 | Max risk/trade: $3.00
 - Overall: **WAIT / NO TRADE**
 - Symbols: BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, NEARUSDT
 
 | Pair | Signal | Score | Price | RSI 4h | Vol x | Stop | Target 1 | Target 2 | Suggested USDT |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| BTCUSDT | WAIT | 1/6 | 44,134 | 22.54 | 3.88 | 42,810 | 46,782.1 | 48,106.1 | 60 |
-| ETHUSDT | WAIT | 1/6 | 1,365.17 | 28.92 | 2.19 | 1,324.21 | 1,447.08 | 1,488.04 | 60 |
-| BNBUSDT | WAIT | 1/6 | 420.77 | 20.62 | 4.39 | 408.147 | 446.016 | 458.639 | 60 |
-| SOLUSDT | WAIT | 1/6 | 55.12 | 34.86 | 1.73 | 53.4664 | 58.4272 | 60.0808 | 60 |
-| XRPUSDT | WAIT | 1/6 | 0.7365 | 26.46 | 2.16 | 0.714405 | 0.78069 | 0.802785 | 60 |
-| NEARUSDT | WAIT | 1/6 | 2.27 | 26.22 | 1.89 | 2.2019 | 2.4062 | 2.4743 | 60 |
+| BTCUSDT | WAIT | 0/6 | 44,830.4 | 29.48 | 1.0 | 43,456.6 | 47,578 | 48,951.7 | 60 |
+| ETHUSDT | WAIT | 0/6 | 1,402.92 | 35.27 | 0.83 | 1,344.44 | 1,519.87 | 1,578.35 | 60 |
+| BNBUSDT | WAIT | 0/6 | 434.76 | 37.75 | 1.06 | 415.482 | 473.316 | 492.594 | 60 |
+| SOLUSDT | WAIT | 0/6 | 55.83 | 37.64 | 1.11 | 54.1551 | 59.1798 | 60.8547 | 60 |
+| XRPUSDT | WAIT | 0/6 | 0.745 | 26.72 | 1.06 | 0.72265 | 0.7897 | 0.81205 | 60 |
+| NEARUSDT | WAIT | 1/6 | 2.352 | 32.72 | 0.56 | 2.21686 | 2.62228 | 2.75742 | 52.2125 |
 
 ## BUY candidate checks
 
